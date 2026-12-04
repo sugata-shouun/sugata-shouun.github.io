@@ -1,6 +1,6 @@
 # 菅田嘯雲 アート ギャラリー  
 
-https://shouun-art-gallery.github.io/  
+https://sugata-shouun.github.io/  
 
 菅田嘯雲が所有する絵画を、後世に遺す目的で、公開する。  
 嘯雲が師事していたと思われる、聖林、林風も、併せて掲載する。  
