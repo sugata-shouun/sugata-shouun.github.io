@@ -8,7 +8,7 @@ https://sugata-shouun.github.io/
 ---
 
 ## リンク集  
-トップページ　　　 ：  
+トップページ ：  
 https://sugata-shouun.github.io/  
 【菅田 嘯雲】作品集：  
 https://sugata-shouun.github.io/shouun/shouun.html  
@@ -17,7 +17,9 @@ https://sugata-shouun.github.io/seirin/seirin.html
 【飯塚 林風】作品集：  
 https://sugata-shouun.github.io/rinpuu/rinpuu.html  
 【その他】　 作品集：  
-https://sugata-shouun.github.io/etc/etc.html"  
+https://sugata-shouun.github.io/etc/etc.html  
+GitHubリポジトリ：  
+https://github.com/sugata-shouun/sugata-shouun.github.io/  
 
 ---
 
